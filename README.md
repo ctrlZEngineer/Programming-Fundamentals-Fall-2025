@@ -15,8 +15,6 @@ Welcome to the repository for **Programming Fundamentals (CSC-100)**. This repos
   Complex geometric shapes and star patterns engineered using nested control loops and boundary checks.
 * **[04-Arcade-Games](./04-Arcade-Games/)**
   Interactive, text-based arcade games including Snake and Gomoku.
-* **[05-Capstone-Jackaroo-King](./05-Capstone-Jackaroo-King/)**
-  The final capstone board game project built by group **Ctrl+Play**, complete with source code, report, and documentation.
 
 ---
 
