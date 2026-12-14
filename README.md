@@ -1,7 +1,7 @@
 # PROGRAMMING FUNDAMENTALS
 ## Course: CSC-100 | Semester: Fall 2025 | Namal University
 
-Welcome to the repository for **Programming Fundamentals (CSC-100)**. This repository houses algorithmic exercises, console-based graphical animations, geometric pattern logic, classic games, and the semester capstone project (**Jackaroo King**).
+Welcome to the repository for **Programming Fundamentals (CSC-100)**. This repository houses algorithmic exercises, console-based graphical animations, geometric pattern logic and classic games.
 
 ---
 
